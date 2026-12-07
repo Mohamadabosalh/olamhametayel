@@ -233,6 +233,13 @@
         .social-link.whatsapp:hover  .social-arrow { stroke: #16a34a; }
         .social-link.waze:hover      .social-arrow { stroke: #0284c7; }
 
+        /* Official Website */
+        .social-icon-wrapper.website {
+            background: linear-gradient(to bottom right, #22c55e, #15803d);
+        }
+        .social-link.website:hover { border-color: #bbf7d0; }
+        .social-link.website:hover .social-arrow { stroke: #15803d; }
+
         /* Footer */
         .footer {
             text-align: center;
@@ -266,6 +273,12 @@
             .social-icon { width: 2.5rem; height: 2.5rem; }
             .social-title { font-size: 1.875rem; }
         }
+
+        /* QR Code */
+        .qr-section { margin-top: 2rem; padding: 2rem 1rem; background: white; border: 1px solid #e5e7eb; border-radius: 1rem; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,.06); }
+        .qr-section h2 { color: #1f2937; margin-bottom: .5rem; font-size: 1.5rem; }
+        .qr-section p { color: #6b7280; }
+        .qr-section img { display: block; width: 220px; max-width: 100%; height: auto; margin: 1rem auto 0; }
     </style>
 </head>
 
@@ -310,6 +323,26 @@
 
         <!-- Social Media Links -->
         <div class="social-links">
+            <!-- Official Website -->
+            <a href="https://olamhametayel.com/" target="_blank" rel="noopener noreferrer" class="social-link website">
+                <div class="social-content">
+                    <div class="social-icon-wrapper website">
+                        <svg class="social-icon" viewBox="0 0 24 24" style="fill:none;stroke:white;stroke-width:1.8" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"/>
+                            <ellipse cx="12" cy="12" rx="4" ry="10"/>
+                            <path d="M2 12h20"/>
+                        </svg>
+                    </div>
+                    <div class="social-text">
+                        <h3 class="social-title">האתר שלנו</h3>
+                        <p class="social-description">לכל המוצרים, המחירים והמבצעים</p>
+                    </div>
+                    <svg class="social-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </div>
+            </a>
+
             <!-- Instagram -->
             <a href="https://www.instagram.com/olamhametayel/" target="_blank" rel="noopener noreferrer" class="social-link instagram">
                 <div class="social-content">
@@ -386,11 +419,15 @@
             <a href="https://maps.app.goo.gl/hvpFtEdXggqF2Q7t5" target="_blank" rel="noopener noreferrer" class="social-link waze">
                 <div class="social-content">
                     <div class="social-icon-wrapper waze">
-                        <img
-                            src="https://rankmyapp.com/wp-content/uploads/2018/03/interna-blog-app-icon-rankmyapp.jpg.webp"
-                            alt="Waze"
-                            class="waze-img"
-                        />
+                        <svg class="waze-img" viewBox="0 0 64 64" role="img" aria-label="Waze">
+                            <rect width="64" height="64" rx="16" fill="#33ccff"/>
+                            <path d="M15 30C15 18 24 10 37 10S58 19 58 32 48 48 36 48H21C11 48 7 43 7 37c5 0 8-2 8-7Z" fill="white" stroke="#171717" stroke-width="2.8" stroke-linejoin="round"/>
+                            <circle cx="24" cy="49" r="5.5" fill="#171717"/>
+                            <circle cx="45" cy="49" r="5.5" fill="#171717"/>
+                            <circle cx="30" cy="26" r="2.5" fill="#171717"/>
+                            <circle cx="44" cy="26" r="2.5" fill="#171717"/>
+                            <path d="M29 34Q37 42 45 34" fill="none" stroke="#171717" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
                     </div>
                     <div class="social-text">
                         <h3 class="social-title">Waze</h3>
@@ -402,6 +439,13 @@
                 </div>
             </a>
         </div>
+
+        <!-- QR Code -->
+        <section class="qr-section" dir="rtl" lang="he">
+            <h2>סרקו והתחברו אלינו</h2>
+            <p>כל הקישורים שלנו במקום אחד</p>
+            <img src="mhdev-qr.webp" alt="קוד QR של עולם המטייל" width="1000" height="1000">
+        </section>
 
         <!-- Footer -->
         <div class="footer">
